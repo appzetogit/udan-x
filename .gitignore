@@ -1,0 +1,7 @@
+
+Backend/.env
+Backend/.env.bak
+Backend/.env.prers
+*.env
+config.bat
+node_modules
